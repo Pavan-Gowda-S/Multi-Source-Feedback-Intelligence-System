@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01_intro",
+    "badge": "INTRODUCTION",
+    "headline": "Multi-Source Feedback Intelligence System",
+    "subline": "Google Play • Apple App Store RSS • Survey CSVs → Real-Time Insights & PDF Reports",
+    "narration": "Product teams receive thousands of customer reviews across Google Play, the Apple App Store, and survey tools every week. The Multi-Source Feedback Intelligence System unifies all of them into one real-time analytics and executive reporting platform."
+  },
+  {
+    "id": "02_kpis",
+    "badge": "STEP 01 • EXECUTIVE KPIs",
+    "headline": "Real-Time Metrics & Anomaly Detection",
+    "subline": "Confidence-Scored Sentiment • Trend Direction • Automatic Critical Issue Alerts",
+    "narration": "At the top of the dashboard, product managers immediately see total feedback volume, average star rating, positive and negative sentiment percentages, model confidence scores, and an automated alert banner whenever critical bugs or negative spikes emerge."
+  },
+  {
+    "id": "03_ingestion",
+    "badge": "STEP 02 • MULTI-SOURCE INGESTION",
+    "headline": "Zero-Key App Store & Survey Pipelines",
+    "subline": "Google Play Scraper • iTunes RSS JSON • Smart CSV Auto-Mapping & NPS Normalization",
+    "narration": "In the sidebar, you can ingest live reviews from Google Play or the Apple App Store RSS feed without any paid API keys, or upload survey CSV exports with automatic column detection and NPS-to-star normalization. Global filters let you slice by date, source, sentiment, and keywords."
+  },
+  {
+    "id": "04_trends",
+    "badge": "STEP 03 • TREND DETECTION",
+    "headline": "Weekly & Daily Sentiment Trajectories",
+    "subline": "Volume vs. Sentiment Overlay • Source Breakdown • Rating Distribution",
+    "narration": "The Overview and Trends tab tracks sentiment and review volume over time, letting you toggle between weekly and daily granularity. Side-by-side charts compare sentiment across Google Play, App Store, and Survey sources at a glance."
+  },
+  {
+    "id": "05_issues",
+    "badge": "STEP 04 • ISSUE PRIORITIZATION",
+    "headline": "0–100 Priority Scoring & Verbatim Evidence",
+    "subline": "Frequency × Negativity × Recent Velocity • TF-IDF Keywords • Customer Quotes",
+    "narration": "Next, the Issue Prioritization tab clusters complaints into actionable categories and ranks them from 0 to 100 using negative frequency, severity, and recent velocity. Expanding any issue reveals top TF-IDF keywords, affected channels, and real customer quotes."
+  },
+  {
+    "id": "06_explorer",
+    "badge": "STEP 05 • LIVE ANALYZER",
+    "headline": "Instant Feedback Classifier & CSV Explorer",
+    "subline": "VADER + TextBlob Ensemble • Calibrated Confidence • One-Click CSV Export",
+    "narration": "In the Feedback Explorer tab, you can test any raw customer comment in real time. Typing a crash report instantly outputs Negative sentiment, calibrated confidence, and the Crash and Stability category, alongside a searchable table and CSV export."
+  },
+  {
+    "id": "07_pdf_outro",
+    "badge": "STEP 06 • WEEKLY PDF REPORT",
+    "headline": "Stakeholder-Ready Executive Summaries",
+    "subline": "One-Click ReportLab PDF • Embedded Charts • Prioritized Action Items",
+    "narration": "Finally, the Weekly PDF Report tab compiles KPIs, trend charts, and top prioritized issues into a clean, stakeholder-ready PDF in one click. Built in modular Python with Streamlit, Scikit-Learn, and ReportLab, it is ready for production product teams."
+  }
+]

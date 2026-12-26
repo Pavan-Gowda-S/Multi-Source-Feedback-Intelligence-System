@@ -1,0 +1,25 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Local runtime databases & generated reports
+data/*.db
+reports/*.pdf
+
+# Intermediate video build artifacts (final media lives in docs/media/)
+demo_video/raw_recordings/
+demo_video/segments/
+demo_video/assets/
+demo_video/qc/
+demo_video/*.mp4
+demo_video/*.png
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/

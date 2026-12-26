@@ -1,0 +1,34 @@
+[project]
+name = "feedback-intelligence-system"
+version = "1.0.0"
+description = "Multi-Source Feedback Intelligence System aggregating Google Play, App Store RSS, and Survey CSVs with Sentiment Analysis, Trend Detection, Issue Prioritization, Streamlit Dashboard, and PDF Reporting."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit>=1.38.0",
+    "pandas>=2.2.0",
+    "numpy>=1.26.0",
+    "plotly>=5.22.0",
+    "google-play-scraper>=1.2.7",
+    "requests>=2.32.0",
+    "vaderSentiment>=3.3.2",
+    "textblob>=0.18.0",
+    "scikit-learn>=1.5.0",
+    "reportlab>=4.2.0",
+    "matplotlib>=3.9.0",
+    "pydantic>=2.8.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+    "ruff>=0.6.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

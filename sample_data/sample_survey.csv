@@ -1,0 +1,9 @@
+response_id,submitted_at,nps_score,feedback_comment,user_email
+SURV-001,2026-12-10,9,"Love the clean dashboard and fast PDF export!",alex@acme.io
+SURV-002,2026-12-12,2,"App crashes every time I upload a PDF attachment on v4.2.0.",priya@acme.io
+SURV-003,2026-12-14,1,"OTP login code never arrives in my inbox, completely locked out.",marcus@acme.io
+SURV-004,2026-12-16,7,"Good overall, would love a Slack integration for critical alerts.",elena@acme.io
+SURV-005,2026-12-18,3,"Charged twice after cancelling my trial subscription. Need refund.",david@acme.io
+SURV-006,2026-12-20,10,"Support team resolved my workspace issue in under 10 minutes!",sofia@acme.io
+SURV-007,2026-12-22,2,"Extremely slow loading times and drains battery in background.",liam@acme.io
+SURV-008,2026-12-24,1,"Freezes on splash screen after the latest update, please fix.",noah@acme.io
